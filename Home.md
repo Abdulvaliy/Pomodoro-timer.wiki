@@ -1,0 +1,3 @@
+# Welcome to the Pomodoro-timer!
+
+**The Pomodoro Technique** is created by _Francesco Cirillo_ for a more productive way to _work_ and _study_. The technique uses a timer to break down work into intervals, traditionally **25 minutes** in length, separated by _short breaks_. Each interval is known as a **pomodoro**, from the Italian word for '**tomato**', after the tomato-shaped kitchen timer that Cirillo used as a university student. 
